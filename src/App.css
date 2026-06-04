@@ -1,0 +1,64 @@
+nav .flex.space-x-6 {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    margin-left: 0 !important;
+    space-x: 0 !important;
+    /* Kan-7ydo l-espace li kiy-khrbeq l-mobile */
+}
+
+nav button {
+    font-size: 12px !important;
+    /* Kan-sghro l-kteba ghir f l-mobile */
+    padding: 4px 8px !important;
+}
+
+
+/* 2. M9addo l-titre dyal Enactus f l-Bannière */
+
+header h1 {
+    font-size: 1.8rem !important;
+    /* Text sghir f l-mobile */
+    line-height: 2.2rem !important;
+}
+
+footer .max-w-6xl {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 2rem !important;
+}
+
+footer .flex.space-x-4 {
+    justify-content: center !important;
+    /* L-liens dyal l-réseaux y-jiw f l-wst */
+}
+
+@media (min-width: 640px) {
+    nav .flex.space-x-6 {
+        justify-content: flex-end !important;
+        gap: 24px !important;
+    }
+    nav button {
+        font-size: 14px !important;
+    }
+    header h1 {
+        font-size: 3rem !important;
+        /* Kay-rje3 text 5xl f l-PC */
+        line-height: 1 !important;
+    }
+}
+
+@media (min-width: 768px) {
+    footer .max-w-6xl {
+        display: grid !important;
+        grid-template-cols: repeat(3, minmax(0, 1fr)) !important;
+        text-align: left !important;
+        align-items: start !important;
+    }
+    footer .flex.space-x-4 {
+        justify-content: flex-start !important;
+    }
+}
